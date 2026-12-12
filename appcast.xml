@@ -3,58 +3,58 @@
     <channel>
         <title>CartGenerator</title>
         <item>
-            <title>0.5.8</title>
-            <pubDate>Fri, 04 Dec 2026 21:27:31 +0900</pubDate>
-            <sparkle:version>0.5.8</sparkle:version>
-            <sparkle:shortVersionString>0.5.8</sparkle:shortVersionString>
+            <title>0.5.9</title>
+            <pubDate>Sat, 12 Dec 2026 20:19:18 +0900</pubDate>
+            <sparkle:version>0.5.9</sparkle:version>
+            <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.8
+            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.9
 
-リリース日：2026-12-04
+リリース日：2026-12-12
 
 対象環境：macOS（Apple Silicon）
 
 配布形式：DMG／Sparkle更新用ZIP（ad-hoc署名、未公証）
 
-## 配布ファイル
-
-- `CartGenerator-0.5.8-macOS-arm64.dmg`
-- サイズ： 270 MB
-- SHA-256: `315568c541468e69f21d2c2bbf40e498512be250c0035537173784da72be65df`
-- 更新用：`CartGenerator-0.5.8-macOS-arm64.zip`
-
 ## 主な変更点
 
-- デジラ・Brickers・アカシックブリックス・StarBrick37の4店舗に対応。店舗を指定する方法と、複数店舗を比較する方法を切り替えられます。
-- 複数店舗比較で、概算送料を含む「支払総額が安いプラン」と「購入店舗数が少ないプラン」を提示。店舗別の内訳、パーツ別の価格・在庫と採用先、送料無料までの不足額を確認できます。
-- 別店舗へ残り数量を引き継いで投入でき、店舗をまたいだ投入実績をまとめてXLSXに保存できます。
-- 商品情報の再利用や並行取得によって、重複アクセスを削減し、商品探索・比較処理を高速化しました。
-- 比較画面のレイアウト・スクロール・明細表示と、パーツ画像の色・配置・視認性を改善しました。
-- 店舗切り替え、カート投入後の照合、一時停止・再開、復旧、ファイル保存などの不具合を修正しました。
-- 送料ルールをアプリ更新とは別に更新できるようにしました。「ヘルプ」から店舗別の送料設定・共通ルールへの復帰・手動更新ができます。設定変更は次回の比較から反映します。
+- 複数店舗の価格・在庫取得を効率化しました。取得経路の改善、同一品番の複数色の集約、商品情報の再利用などにより、重複アクセスを削減します。条件を変更せずに購入プランを見直す場合は、取得済み情報と計算結果を再利用します。
+- 送料計算を改善し、配送先の都道府県、店舗別の配送方法、送料無料条件を考慮できるようにしました。
+- 購入プラン取得中の進捗を店舗別に表示し、パーツ別の価格・在庫、採用先、不足品を確認しやすくしました。
+- Step1のファイルドロップと読込み、Step2の型番編集・検索可能なカラードロップダウンを改善しました。登録された型番・色の組合せに基づき、選択肢を制限し、存在が確認できない組合せをエラー表示します。
+- パーツ画像の描画対象、色定義、プリント柄、輪郭線、中央配置を改善しました。購入プランの不足明細にも画像を表示します。
+- 複数店舗での投入結果は店舗ごとの見出しで確認でき、XLSXには投入先店舗を出力します。前回の購入プランや編集中の内容を保ったまま画面を行き来できるよう改善しました。
+- ファイル読込み・画面遷移時の応答性、クラッシュへの対策、カート照合と待機操作を見直しました。
+- 中止・再開・復旧・店舗切替の安全性を強化しました。投入確定済みの数量や前店舗のカートを保持し、復旧失敗時の意図しない追加投入や異常終了後の誤った再開を防ぐ対策を実施しました。
+
+## 配布ファイル
+
+- `CartGenerator-0.5.9-macOS-arm64.dmg`
+- サイズ： 266 MB
+- SHA-256: `a01cd46f5555ebedd86f5bd043f967e0225d2e41e2cd9b88aa8d43db5477048c`
+- 更新用：`CartGenerator-0.5.9-macOS-arm64.zip`
 
 ## ご利用にあたって
 
-- 送料はポスト配送が利用できる場合の概算です。地域・サイズ・重量・支払方法によって実送料が変わる場合があります。利用者設定では、配送先で利用できる方法と必要な手数料を含めて指定してください。
-- 4店舗の公式送料は2026-12-04に再確認しました。同梱の初期ルールの確認日は2026-11-24です。再確認済みの共通ルールは別ファイルとして配信します。
-- デジラの同日注文をまとめて見積もる方針、投入直前の価格・在庫の再確認は継続しています。
-- 注文・支払い前に、各店舗の実際のカート内容と送料を必ず確認してください。
+- 価格・在庫は取得時点、送料は概算です。注文・支払い前に、実際の各店舗のカート内容と送料を必ず確認してください。
+- 型番・色の組合せはRebrickableの2026-12-07時点の[公開カタログデータ](https://rebrickable.com/downloads/)を使用しています。カタログに未登録のパーツや新商品は、選択や検証が制限される場合があります。
+- 送料の条件は2026-12-05時点で確認した共通ルールを使用し、既存の利用者設定は保持します。
 
 ## 確認内容
 
-- Python全399件、Worker6件のテストが成功しました。
-- 480×600／600×760／920×760で、送料設定の保存・キャンセル・共通値への復帰、購入プランの保持と既存画面を検証しました。
-- 証明書検証を有効にしたローカルHTTPS通信で、更新・ETag・保存値の再利用・通信失敗時の復帰を検証しました。
-- 完成アプリの署名・同梱画面と設定の一致・一時データでの起動と正常終了を確認しました。
+- Python 733件・158サブテスト、Worker 6件が成功しました。
+- 4段階の安定化検証232項目（231正常、1件は既知の大規模プラン計算時間の観測）、180系列・2,368操作の生成試験を実施しました。
+- 480×600／600×760／920×760の製品UI、復旧・店舗切替・比較の再利用・XLSX出力を検証しました。異常系テストは模擬店舗・隔離データを使用しています。
+- アプリの署名と配布物の整合性を確認しました。
 
 ## インストール方法
 
-DMGを開き、CartGenerator.appをApplicationsへドラッグしてください。既存版は終了してから置き換えます。更新公開後は「ヘルプ → 更新を確認…」からも更新できます。
+DMGを開き、CartGenerator.appをApplicationsへドラッグしてください。既存版を終了してから置き換えます。更新公開後は「ヘルプ → 更新を確認…」からも更新できます。
 
 本アプリは未公証です。初回起動時にmacOSの確認が表示される場合があります。既存の利用案内に沿って起動してください。
 ]]></description>
-            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.8/CartGenerator-0.5.8-macOS-arm64.zip" length="252332099" type="application/octet-stream" sparkle:edSignature="0H5w+lh4Bd3Qhbsht8fhGy0ohmw8IEoC37CJrlRSv/wrniYhSiYDIXmHl3v9Z/sBal6zrslErExwPu4+dVX3DQ=="/>
+            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.9/CartGenerator-0.5.9-macOS-arm64.zip" length="245063031" type="application/octet-stream" sparkle:edSignature="LWCasU/tD/3Afpvnlvr4Ht0GH9NsyWqm82zaiOCOtiN2mmZWN263+Qv/6Pz/1D22XL5/3TTPQ/2A94DUe0rIBw=="/>
         </item>
     </channel>
 </rss>
