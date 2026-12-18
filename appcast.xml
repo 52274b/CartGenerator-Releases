@@ -3,15 +3,13 @@
     <channel>
         <title>CartGenerator</title>
         <item>
-            <title>0.5.9</title>
-            <pubDate>Sat, 12 Dec 2026 20:19:18 +0900</pubDate>
-            <sparkle:version>0.5.9</sparkle:version>
-            <sparkle:shortVersionString>0.5.9</sparkle:shortVersionString>
+            <title>0.5.10</title>
+            <pubDate>Fri, 18 Dec 2026 21:23:16 +0900</pubDate>
+            <sparkle:version>0.5.10</sparkle:version>
+            <sparkle:shortVersionString>0.5.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.9
-
-リリース日：2026-12-12
+            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.10
 
 対象環境：macOS（Apple Silicon）
 
@@ -19,42 +17,37 @@
 
 ## 主な変更点
 
-- 複数店舗の価格・在庫取得を効率化しました。取得経路の改善、同一品番の複数色の集約、商品情報の再利用などにより、重複アクセスを削減します。条件を変更せずに購入プランを見直す場合は、取得済み情報と計算結果を再利用します。
-- 送料計算を改善し、配送先の都道府県、店舗別の配送方法、送料無料条件を考慮できるようにしました。
-- 購入プラン取得中の進捗を店舗別に表示し、パーツ別の価格・在庫、採用先、不足品を確認しやすくしました。
-- Step1のファイルドロップと読込み、Step2の型番編集・検索可能なカラードロップダウンを改善しました。登録された型番・色の組合せに基づき、選択肢を制限し、存在が確認できない組合せをエラー表示します。
-- パーツ画像の描画対象、色定義、プリント柄、輪郭線、中央配置を改善しました。購入プランの不足明細にも画像を表示します。
-- 複数店舗での投入結果は店舗ごとの見出しで確認でき、XLSXには投入先店舗を出力します。前回の購入プランや編集中の内容を保ったまま画面を行き来できるよう改善しました。
-- ファイル読込み・画面遷移時の応答性、クラッシュへの対策、カート照合と待機操作を見直しました。
-- 中止・再開・復旧・店舗切替の安全性を強化しました。投入確定済みの数量や前店舗のカートを保持し、復旧失敗時の意図しない追加投入や異常終了後の誤った再開を防ぐ対策を実施しました。
+- アプリの利用状況と処理の信頼性を把握するため、利用統計の取得を開始しました。処理の安定性や今後の改善に役立てます。取得する情報と保管期間は「ヘルプ」メニューの「利用統計について」から確認できます。
+- 利用統計の送信をバックグラウンドで処理し、通信障害時も購入リストの編集・購入プランの比較・カート投入を継続できるようにしました。
+- 処理中断・復旧時の状態確認を強化し、記録された投入結果と復旧内容に矛盾がある場合は、誤った再開を防ぐようにしました。
+- XLSX保存時の結果の保持と画面操作の制御を改善し、複数店舗での投入実績をより安全に保存できるようにしました。
+- 画面遷移、パーツ画像の表示、処理状態の管理を改善し、全体の安定性を高めました。
 
-## 配布ファイル
+## 利用統計について
 
-- `CartGenerator-0.5.9-macOS-arm64.dmg`
-- サイズ： 266 MB
-- SHA-256: `a01cd46f5555ebedd86f5bd043f967e0225d2e41e2cd9b88aa8d43db5477048c`
-- 更新用：`CartGenerator-0.5.9-macOS-arm64.zip`
-
-## ご利用にあたって
-
-- 価格・在庫は取得時点、送料は概算です。注文・支払い前に、実際の各店舗のカート内容と送料を必ず確認してください。
-- 型番・色の組合せはRebrickableの2026-12-07時点の[公開カタログデータ](https://rebrickable.com/downloads/)を使用しています。カタログに未登録のパーツや新商品は、選択や検証が制限される場合があります。
-- 送料の条件は2026-12-05時点で確認した共通ルールを使用し、既存の利用者設定は保持します。
+ランダムなインストールID、アプリバージョン、利用日、明細数・数量、比較や投入の所要時間・結果、分類したエラーなどを取得します。購入リストに含まれる個々の型番・色、ファイル内容、ログイン情報、配送先や支払い情報は取得対象外です。生データは原則180日間保存されます。
 
 ## 確認内容
 
-- Python 733件・158サブテスト、Worker 6件が成功しました。
-- 4段階の安定化検証232項目（231正常、1件は既知の大規模プラン計算時間の観測）、180系列・2,368操作の生成試験を実施しました。
-- 480×600／600×760／920×760の製品UI、復旧・店舗切替・比較の再利用・XLSX出力を検証しました。異常系テストは模擬店舗・隔離データを使用しています。
-- アプリの署名と配布物の整合性を確認しました。
+- 製品818件・158サブテスト、Analytics SDK91件、Worker193件、管理画面113件、既存Worker6件の試験が成功しました。
+- 155明細・3,338個の購入リストを使用し、模擬店舗で通常通信・通信障害・計測無効の3条件を各3回検証しました。すべての試験で投入数量が一致しました。
 
-## インストール方法
+## 配布ファイル
+
+- `CartGenerator-0.5.10-macOS-arm64.dmg`
+- サイズ： 267 MB
+- SHA-256: `1f725f8525019d92254761b44cb4119c5f65fc124238d1f684bdadf5cdff8ba5`
+- 更新用：`CartGenerator-0.5.10-macOS-arm64.zip`
+
+## ご利用にあたって
+
+価格・在庫は取得時点の情報で、送料は概算です。注文・支払い前に各店舗のカート内容と送料をご確認ください。
 
 DMGを開き、CartGenerator.appをApplicationsへドラッグしてください。既存版を終了してから置き換えます。更新公開後は「ヘルプ → 更新を確認…」からも更新できます。
 
-本アプリは未公証です。初回起動時にmacOSの確認が表示される場合があります。既存の利用案内に沿って起動してください。
+本アプリは未公証です。初回起動時にmacOSの確認が表示される場合があります。
 ]]></description>
-            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.9/CartGenerator-0.5.9-macOS-arm64.zip" length="245063031" type="application/octet-stream" sparkle:edSignature="LWCasU/tD/3Afpvnlvr4Ht0GH9NsyWqm82zaiOCOtiN2mmZWN263+Qv/6Pz/1D22XL5/3TTPQ/2A94DUe0rIBw=="/>
+            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.10/CartGenerator-0.5.10-macOS-arm64.zip" length="245148195" type="application/octet-stream" sparkle:edSignature="q99ZtEsspPIefovQ5MwKlZqdZZ5NINwUG9MnOs753r54R4BLUJ8jWbwZL3iTd83LWZy/NjYdQr0zNNSu/YzJDg=="/>
         </item>
     </channel>
 </rss>
