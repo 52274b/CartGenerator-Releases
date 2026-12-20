@@ -3,13 +3,13 @@
     <channel>
         <title>CartGenerator</title>
         <item>
-            <title>0.5.10</title>
-            <pubDate>Fri, 18 Dec 2026 21:23:16 +0900</pubDate>
-            <sparkle:version>0.5.10</sparkle:version>
-            <sparkle:shortVersionString>0.5.10</sparkle:shortVersionString>
+            <title>0.5.11</title>
+            <pubDate>Sun, 20 Dec 2026 02:08:39 +0900</pubDate>
+            <sparkle:version>0.5.11</sparkle:version>
+            <sparkle:shortVersionString>0.5.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.10
+            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.11
 
 対象環境：macOS（Apple Silicon）
 
@@ -17,37 +17,31 @@
 
 ## 主な変更点
 
-- アプリの利用状況と処理の信頼性を把握するため、利用統計の取得を開始しました。処理の安定性や今後の改善に役立てます。取得する情報と保管期間は「ヘルプ」メニューの「利用統計について」から確認できます。
-- 利用統計の送信をバックグラウンドで処理し、通信障害時も購入リストの編集・購入プランの比較・カート投入を継続できるようにしました。
-- 処理中断・復旧時の状態確認を強化し、記録された投入結果と復旧内容に矛盾がある場合は、誤った再開を防ぐようにしました。
-- XLSX保存時の結果の保持と画面操作の制御を改善し、複数店舗での投入実績をより安全に保存できるようにしました。
-- 画面遷移、パーツ画像の表示、処理状態の管理を改善し、全体の安定性を高めました。
+- BrickLink Studio のモデルファイル（IO・LDR・MPD）を直接読み込めるようになりました。サブモデルを含む構成にも対応しています。
+- StudioのパーツリストCSV、Rebrickable CSV、LEGO Pick-a-Brick CSVに対応しました。
+- 自作CSV/TXTでは英語ヘッダー（PartNumber,ColorName,Quantity）に加え、従来の日本語ヘッダーも使用できます。
+- 色はBrickLinkの英語名称や対応店舗の色名で指定できます。色指定なしはANYで扱います。
+- 入力ファイルの対応形式と、各サービスからの書き出し方法をStep1のヘルプに追加しました。
+- 型番・色の組み合わせを確認し、特定できない明細は内容確認画面で修正できるようにしました。
 
 ## 利用統計について
 
-ランダムなインストールID、アプリバージョン、利用日、明細数・数量、比較や投入の所要時間・結果、分類したエラーなどを取得します。購入リストに含まれる個々の型番・色、ファイル内容、ログイン情報、配送先や支払い情報は取得対象外です。生データは原則180日間保存されます。
-
-## 確認内容
-
-- 製品818件・158サブテスト、Analytics SDK91件、Worker193件、管理画面113件、既存Worker6件の試験が成功しました。
-- 155明細・3,338個の購入リストを使用し、模擬店舗で通常通信・通信障害・計測無効の3条件を各3回検証しました。すべての試験で投入数量が一致しました。
+読み込んだファイルの形式、明細数（SKU数）、希望数量を利用統計に追加しました。個々の型番や色、ファイル名・内容は送信対象外です。
 
 ## 配布ファイル
 
-- `CartGenerator-0.5.10-macOS-arm64.dmg`
-- サイズ： 267 MB
-- SHA-256: `1f725f8525019d92254761b44cb4119c5f65fc124238d1f684bdadf5cdff8ba5`
-- 更新用：`CartGenerator-0.5.10-macOS-arm64.zip`
+- `CartGenerator-0.5.11-macOS-arm64.dmg`
+- サイズ： 268 MB
+- SHA-256: `aadee11201408f4a259a93e3f5f3c78eb7305ed70a877fff3267d5eb5e5a0225`
+- 更新用：`CartGenerator-0.5.11-macOS-arm64.zip`
 
 ## ご利用にあたって
-
-価格・在庫は取得時点の情報で、送料は概算です。注文・支払い前に各店舗のカート内容と送料をご確認ください。
 
 DMGを開き、CartGenerator.appをApplicationsへドラッグしてください。既存版を終了してから置き換えます。更新公開後は「ヘルプ → 更新を確認…」からも更新できます。
 
 本アプリは未公証です。初回起動時にmacOSの確認が表示される場合があります。
 ]]></description>
-            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.10/CartGenerator-0.5.10-macOS-arm64.zip" length="245148195" type="application/octet-stream" sparkle:edSignature="q99ZtEsspPIefovQ5MwKlZqdZZ5NINwUG9MnOs753r54R4BLUJ8jWbwZL3iTd83LWZy/NjYdQr0zNNSu/YzJDg=="/>
+            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.11/CartGenerator-0.5.11-macOS-arm64.zip" length="246306802" type="application/octet-stream" sparkle:edSignature="iKIT5RMqMxcLDqRzEKzWy9sRU1ga8Sj+nakl9Y47/Q09GACbxgDknyPg0y4H+4FIwZCbTns6LtSKWe8qzW6OBg=="/>
         </item>
     </channel>
 </rss>
