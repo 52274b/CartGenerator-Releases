@@ -3,13 +3,13 @@
     <channel>
         <title>CartGenerator</title>
         <item>
-            <title>0.5.11</title>
-            <pubDate>Sun, 20 Dec 2026 02:08:39 +0900</pubDate>
-            <sparkle:version>0.5.11</sparkle:version>
-            <sparkle:shortVersionString>0.5.11</sparkle:shortVersionString>
+            <title>0.5.12</title>
+            <pubDate>Sun, 20 Dec 2026 14:47:40 +0900</pubDate>
+            <sparkle:version>0.5.12</sparkle:version>
+            <sparkle:shortVersionString>0.5.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.11
+            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.12
 
 対象環境：macOS（Apple Silicon）
 
@@ -17,23 +17,18 @@
 
 ## 主な変更点
 
-- BrickLink Studio のモデルファイル（IO・LDR・MPD）を直接読み込めるようになりました。サブモデルを含む構成にも対応しています。
-- StudioのパーツリストCSV、Rebrickable CSV、LEGO Pick-a-Brick CSVに対応しました。
-- 自作CSV/TXTでは英語ヘッダー（PartNumber,ColorName,Quantity）に加え、従来の日本語ヘッダーも使用できます。
-- 色はBrickLinkの英語名称や対応店舗の色名で指定できます。色指定なしはANYで扱います。
-- 入力ファイルの対応形式と、各サービスからの書き出し方法をStep1のヘルプに追加しました。
-- 型番・色の組み合わせを確認し、特定できない明細は内容確認画面で修正できるようにしました。
-
-## 利用統計について
-
-読み込んだファイルの形式、明細数（SKU数）、希望数量を利用統計に追加しました。個々の型番や色、ファイル名・内容は送信対象外です。
+- 初めて利用する方にも目的が伝わるよう、Step1の見出しとファイル追加の説明を分かりやすい表現へ変更しました。
+- Step1の対応形式案内で「LEGO Pick-a-Brick CSV」が名称の途中で改行されないようにしました。
+- 対応ファイル形式のQuestionアイコンをPhosphor IconsのQuestion Regularへ統一し、文字列に対して上下中央に見えるよう位置を調整しました。
+- メニューバーの「ヘルプ」が二重に表示される問題を修正し、既存の項目を1つのメニューへ統合しました。
+- 入力形式の詳細説明、アイコンのクリック領域、既存のファイル選択動作はそのまま維持しています。
 
 ## 配布ファイル
 
-- `CartGenerator-0.5.11-macOS-arm64.dmg`
-- サイズ： 268 MB
-- SHA-256: `aadee11201408f4a259a93e3f5f3c78eb7305ed70a877fff3267d5eb5e5a0225`
-- 更新用：`CartGenerator-0.5.11-macOS-arm64.zip`
+- `CartGenerator-0.5.12-macOS-arm64.dmg`
+- サイズ： 270 MB
+- SHA-256: `5719e1211e9a52cfc621afc65460170480211e202ef801c0dddb008a82d68476`
+- 更新用：`CartGenerator-0.5.12-macOS-arm64.zip`
 
 ## ご利用にあたって
 
@@ -41,7 +36,7 @@ DMGを開き、CartGenerator.appをApplicationsへドラッグしてください
 
 本アプリは未公証です。初回起動時にmacOSの確認が表示される場合があります。
 ]]></description>
-            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.11/CartGenerator-0.5.11-macOS-arm64.zip" length="246306802" type="application/octet-stream" sparkle:edSignature="iKIT5RMqMxcLDqRzEKzWy9sRU1ga8Sj+nakl9Y47/Q09GACbxgDknyPg0y4H+4FIwZCbTns6LtSKWe8qzW6OBg=="/>
+            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.12/CartGenerator-0.5.12-macOS-arm64.zip" length="246307456" type="application/octet-stream" sparkle:edSignature="chY77234PRPIAIwQXvCMp0bvIgaZSHUyg5beHf3q5fzrxtkbZE52hqNrQJeE5tmBqejYD88LI+GoJg5aHXjbCQ=="/>
         </item>
     </channel>
 </rss>
