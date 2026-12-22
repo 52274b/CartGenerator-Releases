@@ -3,13 +3,13 @@
     <channel>
         <title>CartGenerator</title>
         <item>
-            <title>0.5.12</title>
-            <pubDate>Sun, 20 Dec 2026 14:47:40 +0900</pubDate>
-            <sparkle:version>0.5.12</sparkle:version>
-            <sparkle:shortVersionString>0.5.12</sparkle:shortVersionString>
+            <title>0.5.13</title>
+            <pubDate>Tue, 22 Dec 2026 08:20:17 +0900</pubDate>
+            <sparkle:version>0.5.13</sparkle:version>
+            <sparkle:shortVersionString>0.5.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.12
+            <description sparkle:format="markdown"><![CDATA[# CartGenerator 0.5.13
 
 対象環境：macOS（Apple Silicon）
 
@@ -17,18 +17,15 @@
 
 ## 主な変更点
 
-- 初めて利用する方にも目的が伝わるよう、Step1の見出しとファイル追加の説明を分かりやすい表現へ変更しました。
-- Step1の対応形式案内で「LEGO Pick-a-Brick CSV」が名称の途中で改行されないようにしました。
-- 対応ファイル形式のQuestionアイコンをPhosphor IconsのQuestion Regularへ統一し、文字列に対して上下中央に見えるよう位置を調整しました。
-- メニューバーの「ヘルプ」が二重に表示される問題を修正し、既存の項目を1つのメニューへ統合しました。
-- 入力形式の詳細説明、アイコンのクリック領域、既存のファイル選択動作はそのまま維持しています。
+- 複数店舗比較のプラン作成処理を高速化し、大きな購入希望リストでの待ち時間を短縮しました。
+- 最安プランと購入店舗数最少プランの優先順位、送料込み計算、既存4店舗の検索・カート投入動作はそのまま維持しています。
 
 ## 配布ファイル
 
-- `CartGenerator-0.5.12-macOS-arm64.dmg`
-- サイズ： 270 MB
-- SHA-256: `5719e1211e9a52cfc621afc65460170480211e202ef801c0dddb008a82d68476`
-- 更新用：`CartGenerator-0.5.12-macOS-arm64.zip`
+- `CartGenerator-0.5.13-macOS-arm64.dmg`
+- サイズ： 271 MB
+- SHA-256: `034c9581d358091398e666d34f2143e978f7148915e6a6ca658a8b7a8b85943c`
+- 更新用：`CartGenerator-0.5.13-macOS-arm64.zip`
 
 ## ご利用にあたって
 
@@ -36,7 +33,7 @@ DMGを開き、CartGenerator.appをApplicationsへドラッグしてください
 
 本アプリは未公証です。初回起動時にmacOSの確認が表示される場合があります。
 ]]></description>
-            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.12/CartGenerator-0.5.12-macOS-arm64.zip" length="246307456" type="application/octet-stream" sparkle:edSignature="chY77234PRPIAIwQXvCMp0bvIgaZSHUyg5beHf3q5fzrxtkbZE52hqNrQJeE5tmBqejYD88LI+GoJg5aHXjbCQ=="/>
+            <enclosure url="https://github.com/52274b/CartGenerator-Releases/releases/download/v0.5.13/CartGenerator-0.5.13-macOS-arm64.zip" length="246310975" type="application/octet-stream" sparkle:edSignature="rBwRQBwVE57cQWVM3uhZbgzOK8JHgvElSDtEkQ89piGQfP0mv7aXmCx0CXed6iIF1l18KmOAXzHAm+veCzZPCw=="/>
         </item>
     </channel>
 </rss>
